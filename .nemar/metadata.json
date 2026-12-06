@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Older adults",
-  "description": "Raw 64-channel BioSemi ActiveTwo (2048 Hz) Mobile Brain-Body Imaging (MoBI) EEG recordings from 37 older adults performing a 1-back visual Go/NoGo response inhibition task while sitting and walking on a treadmill. The dataset supports investigation of cognitive control and neural resource reallocation under dual-task walking conditions in aging. It totals about 34.7 hours of continuous EEGLAB recordings.",
-  "methods_description": "64-channel BioSemi ActiveTwo EEG was recorded at 2048 Hz with CMS/DRL common-mode reference while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with identifying header information scrubbed.",
+  "description": "Raw 64-channel BioSemi EEG recorded with a Mobile Brain-Body Imaging (MoBI) approach from 37 older adults performing a 1-back visual Go/NoGo response inhibition task while sitting and walking on a treadmill. The dataset supports study of cognitive control and neural resource reallocation under dual-task walking conditions in aging. It is a BIDS-curated version of a Dryad deposit and includes automated quality-control reports.",
+  "methods_description": "64-channel BioSemi ActiveTwo EEG sampled at 2048 Hz with CMS/DRL reference, recorded while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Data are stored as continuous EEGLAB .set/.fdt recordings.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,15 +37,15 @@
       "term": "dual-task walking"
     },
     {
-      "term": "Go/NoGo task"
+      "term": "Go/NoGo"
+    },
+    {
+      "term": "older adults"
     },
     {
       "term": "Aging",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
-    },
-    {
-      "term": "Cognitive control"
     }
   ],
   "related_identifiers": [
@@ -97,5 +97,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "87e15849d21f828daddd3c28edf852911318d2b8c838c49baef2b4d743f07089"
+  "source_hash": "190f2502862e330345e9d578db9ec62598ff2aca6d4c160738f3bd401df7ec41"
 }
