@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Older adults",
+  "description": "Raw 64-channel BioSemi ActiveTwo (2048 Hz) Mobile Brain-Body Imaging (MoBI) EEG recordings from 37 older adults performing a 1-back visual Go/NoGo response inhibition task while sitting and walking on a treadmill. The dataset supports investigation of cognitive control and neural resource reallocation under dual-task walking conditions in aging. It totals about 34.7 hours of continuous EEGLAB recordings.",
+  "methods_description": "64-channel BioSemi ActiveTwo EEG was recorded at 2048 Hz with CMS/DRL common-mode reference while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with identifying header information scrubbed.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Eleni Patelaki": {
       "orcid": "0000-0001-7036-3876"
@@ -18,6 +23,31 @@
       "orcid": "0000-0001-8570-6325"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Mobile Brain-Body Imaging"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "dual-task walking"
+    },
+    {
+      "term": "Go/NoGo task"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "Cognitive control"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.xsj3tx9nb",
@@ -51,14 +81,11 @@
       "award_number": "3P50HD103536-05S1"
     }
   ],
-  "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Older adults",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "63.16 GB (76 files)"
   ],
@@ -70,32 +97,5 @@
     ".set",
     ".tsv"
   ],
-  "description": "Raw 64-channel BioSemi ActiveTwo EEG recorded at 2048 Hz from 37 older adults using a Mobile Brain-Body Imaging (MoBI) approach. Participants performed a 1-back visual Go/NoGo response inhibition task while sitting and while walking on a treadmill, enabling study of dual-task effects on cognitive control in aging. Data are provided as continuous EEGLAB recordings in BIDS format, totaling about 34.7 hours.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz with CMS/DRL common-mode reference. Participants performed a 1-back visual Go/NoGo response inhibition task under sitting and treadmill walking conditions. Recordings are stored as continuous EEGLAB .set/.fdt files.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Mobile Brain-Body Imaging"
-    },
-    {
-      "term": "response inhibition"
-    },
-    {
-      "term": "dual-task walking"
-    },
-    {
-      "term": "older adults"
-    },
-    {
-      "term": "Go/NoGo task"
-    },
-    {
-      "term": "Aging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
-    }
-  ],
-  "source_hash": "ccb15f10ac9fb42b9a2d4f11463fdfdf468c78764e7cf240bd1ea6a2c76984a4"
+  "source_hash": "87e15849d21f828daddd3c28edf852911318d2b8c838c49baef2b4d743f07089"
 }
