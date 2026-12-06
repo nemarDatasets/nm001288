@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Older adults",
-  "description": "Raw 64-channel BioSemi EEG recorded with a Mobile Brain-Body Imaging (MoBI) approach from 37 older adults performing a 1-back visual Go/NoGo response inhibition task while sitting and walking on a treadmill. The dataset supports study of cognitive control and neural resource reallocation under dual-task walking conditions in aging. It is a BIDS-curated version of a Dryad deposit and includes automated quality-control reports.",
-  "methods_description": "64-channel BioSemi ActiveTwo EEG sampled at 2048 Hz with CMS/DRL reference, recorded while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Data are stored as continuous EEGLAB .set/.fdt recordings.",
+  "description": "Raw 64-channel BioSemi EEG recorded with a Mobile Brain-Body Imaging (MoBI) setup from 37 older adults performing a 1-back visual Go/NoGo response inhibition task while sitting and while walking on a treadmill. The dataset supports study of cognitive control and neural resource allocation under dual-task walking conditions in aging. It is a BIDS-curated version of a Dryad deposit and includes automated quality-control reports.",
+  "methods_description": "EEG was recorded at 2048 Hz with a 64-channel BioSemi ActiveTwo system (CMS/DRL reference) while participants performed a visual Go/NoGo response inhibition task (1-back) during sitting and treadmill walking. Data are stored as continuous EEGLAB .set/.fdt files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,15 +37,15 @@
       "term": "dual-task walking"
     },
     {
-      "term": "Go/NoGo"
-    },
-    {
-      "term": "older adults"
+      "term": "Go/NoGo task"
     },
     {
       "term": "Aging",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "Cognitive control"
     }
   ],
   "related_identifiers": [
@@ -95,7 +95,8 @@
     ".json",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "190f2502862e330345e9d578db9ec62598ff2aca6d4c160738f3bd401df7ec41"
+  "source_hash": "18d6b7c3315f5df1e8ac07da05ef75e83fe908b844c0acdcd185a5d3a8b1bf23"
 }
