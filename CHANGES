@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - Documented derivatives/neuralreport/ in README.
+
 1.0.1 2026-12-06
   - Added SourceDatasets[0].Version="3" (Dryad version converted) in dataset_description.json.
 
